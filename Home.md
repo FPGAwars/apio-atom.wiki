@@ -2,37 +2,24 @@
 
 Develop hardware for open FPGAs easily
 
-![](https://github.com/FPGAwars/apio-ide/raw/master/doc/apio-ide-screenshot-1.png)
-
-## Introduction
-
-**Apio-ide** is an Integrated development environment based on [Atom](https://atom.io/),  [APIO](https://github.com/FPGAwars/apio) and [Platformio-ide](http://platformio.org/), for developing hardware for the **ICE40 Lattice FPGAs family**. These FPGAs are the first that are supported by a fully opensource toolchain: [Icestorm project](http://www.clifford.at/icestorm/)
-
-Generate the **bistream** from the **Verilog** files, and then upload it into the FPGA
-
-## Supported boards
-
-| Picture        | Board          |
-| :------------- | :------------- |
-| ![](https://github.com/FPGAwars/apio-ide/raw/master/doc/icestick-1.png)      | [Icestick](http://www.latticesemi.com/icestick)       |
-| ![](https://github.com/FPGAwars/apio-ide/raw/master/doc/icezum-1.png)      | [IceZum Alhambra](https://github.com/FPGAwars/icezum/wiki) |
-| ![](https://github.com/FPGAwars/apio-ide/raw/master/doc/nandland-go-board-1.jpg)      | [Nandland go board](https://www.nandland.com/goboard/introduction.html) |
-
 ## Installation
 
-TODO
+1. [Install apio](http://apiodoc.readthedocs.io/en/stable/source/installation.html)
+2. Install all tools: `apio install --all`
+3. [Install Atom](https://atom.io/)
+4. Install Apio-ide package: Edit > Preferences. + Install: search and install _apio-ide_
+5. Add your `echo $PATH` in the setting:
+[]
+6. Restart Atom
 
-## License
+## Quick start
 
-Released under the GLP v2 license
+1. Open an empty folder. E.g. leds
+[]
+2. Create an example: Apio > Examples and select the example.
+[]
+3. Verify, Build, Upload, Clean, Simulate and launch the time analysis using the menu or the toolbar
+[]
+4. Also you can check the pinouts in Apio > Boards Pinouts.
 
-## Authors
-* Juan Gonzalez-Gomez (Obijuan)
-* Jesús Arroyo
-
-## Credits
-* [Icestorm project](http://www.clifford.at/icestorm/)
-* [Platformio-ide](http://platformio.org/)
-* [APIO](https://github.com/FPGAwars/apio)
-
-
+> Note: use only one project folder in the top level tree to avoid this Atom Core issue: https://github.com/noseglid/atom-build/issues/419.
