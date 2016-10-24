@@ -12,12 +12,7 @@ Experimental open FPGA IDE
  ![](https://github.com/FPGAwars/apio-ide/raw/master/doc/apio-ide-setting.png)
 6. Restart Atom
 
-NOTE: debian users can also install the application and its packages by executing:
-
-```bash
-$ curl -sSL http://fpgalibre.sf.net/debian/go | sudo sh
-$ sudo apt-get install apio
-```
+NOTE: debian users can also install the application by using apt-get. More information here: http://fpgalibre.sourceforge.net/ice40.html
 
 ## Quick start
 
